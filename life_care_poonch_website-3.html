@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Life Care Multispeciality Hospital, Poonch — 24-hour hospital care at Nakhan Wali Road, Old City, Poonch, Jammu and Kashmir.">
+<title>Life Care Multispeciality Hospital | Poonch</title>
+<style>
+:root{
+  --navy:#073b4c; --teal:#0aa6a6; --green:#159957; --mint:#e9fbf7;
+  --ink:#102a35; --muted:#60727b; --white:#fff; --line:#e4eef0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#f7fbfc;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:var(--navy);color:#fff;padding:10px 6%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:14px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 6%;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy)}
+.logo{width:45px;height:45px;border-radius:14px;background:linear-gradient(135deg,#0aa6a6,#159957);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 8px 20px #0aa6a633}
+.navlinks{display:flex;gap:24px;font-weight:650;font-size:14px;color:#38515b}
+.navlinks a:hover{color:var(--teal)}
+.hero{padding:78px 6% 70px;background:radial-gradient(circle at 85% 20%,#c9fff0 0,transparent 32%),linear-gradient(135deg,#eefcf9,#fff)}
+.hero-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#dff9f2;color:#087d70;padding:8px 14px;border-radius:999px;font-weight:750;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(38px,5vw,66px);line-height:1.05;letter-spacing:-2px;color:var(--navy);margin-bottom:18px}
+.hero p{font-size:18px;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 21px;border-radius:12px;font-weight:800;border:1px solid transparent;transition:.2s}
+.primary{background:var(--teal);color:#fff;box-shadow:0 10px 24px #0aa6a633}.primary:hover{transform:translateY(-2px)}
+.secondary{background:#fff;border-color:#cfe1e5;color:var(--navy)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 20px 60px #073b4c18}
+.heart{width:78px;height:78px;border-radius:22px;background:var(--mint);display:grid;place-items:center;font-size:42px;margin-bottom:18px}
+.hero-card h3{font-size:24px;color:var(--navy);margin-bottom:8px}
+.status{display:flex;align-items:center;gap:9px;color:#138a56;font-weight:800;margin:13px 0 20px}
+.dot{width:10px;height:10px;background:#1fb86b;border-radius:50%;box-shadow:0 0 0 5px #1fb86b1c}
+.info{display:grid;gap:12px}
+.info div{padding:13px 14px;background:#f7fbfc;border-radius:12px;font-size:14px}
+section{padding:78px 6%}
+.wrap{max-width:1200px;margin:auto}
+.section-head{max-width:720px;margin-bottom:34px}
+.kicker{color:var(--teal);font-weight:850;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.12;color:var(--navy);margin:8px 0 12px}
+.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 10px 30px #073b4c0b}
+.icon{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:23px;margin-bottom:16px}
+.card h3{font-size:20px;color:var(--navy);margin-bottom:7px}
+.card p{font-size:14px;color:var(--muted)}
+.band{background:var(--navy);color:#fff}
+.band h2{color:#fff}
+.band p{color:#d2e1e6}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.stat{padding:25px;border:1px solid #ffffff20;background:#ffffff0b;border-radius:18px}
+.stat strong{font-size:30px;display:block}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}
+.contact-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.contact-item{display:flex;gap:15px;margin:18px 0}
+.contact-item .icon{flex:none;margin:0;width:42px;height:42px}
+.map{min-height:330px;border-radius:22px;background:linear-gradient(135deg,#dff9f2,#e9f3f7);display:grid;place-items:center;text-align:center;padding:30px;border:1px solid var(--line)}
+footer{background:#062d3a;color:#cfe0e5;padding:30px 6%;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){
+  .navlinks{display:none}.hero{padding-top:55px}.hero-grid,.contact-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr}
+  section{padding:58px 6%}h1{letter-spacing:-1px}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <span>🏥 Life Care Multispeciality Hospital</span>
+  <span>🕐 Open 24 Hours</span>
+</div>
+
+<nav>
+  <a class="brand" href="#home">
+    <span class="logo">✚</span>
+    <span>Life Care<br><small>Multispeciality Hospital</small></span>
+  </a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#care">Our Care</a><a href="#contact">Contact</a>
+  </div>
+  <a class="btn primary" href="tel:+919541996123">📞 Call Now</a>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-grid">
+    <div>
+      <div class="badge">● 24-HOUR CARE • POONCH</div>
+      <h1>Care that puts<br>people first.</h1>
+      <p>Life Care Multispeciality Hospital is a local healthcare facility in Poonch, Jammu and Kashmir, focused on accessible, compassionate care for patients and families.</p>
+      <div class="actions">
+        <a class="btn primary" href="tel:+919541996123">📞 095419 96123</a>
+        <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Life+Care+Multispeciality+Hospital+Nakhan+Wali+Road+Poonch+Jammu+Kashmir">📍 Get Directions</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="heart">♥</div>
+      <h3>Life Care Multispeciality Hospital</h3>
+      <p style="color:#60727b">Nakhan Wali Road, Old City, Poonch, Jammu and Kashmir 185101</p>
+      <div class="status"><span class="dot"></span> Open 24 hours</div>
+      <div class="info">
+        <div>⭐ <strong>5.0</strong> Google rating · 2 reviews</div>
+        <div>📞 <strong>095419 96123</strong></div>
+        <div>📍 <strong>Poonch, J&K 185101</strong></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">About Life Care</div>
+      <h2>A modern, welcoming healthcare presence for Poonch.</h2>
+      <p>This website is designed as a professional digital home for the hospital, making it easy for patients to find the hospital, call directly and get directions.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="icon">🕐</div><h3>24-Hour Availability</h3><p>The hospital's Google Business listing currently shows the facility as open 24 hours.</p></div>
+      <div class="card"><div class="icon">📍</div><h3>Easy to Find</h3><p>Located on Nakhan Wali Road in Old City, Poonch, Jammu and Kashmir.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Patient First</h3><p>A clean, simple website experience designed around quick access to essential hospital information.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="care">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker" style="color:#6ce5d1">Our Care</div>
+      <h2>Everything important, right where patients need it.</h2>
+      <p>Service and doctor details can be added here once the hospital provides its confirmed departments, doctors, diagnostics and facilities.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>24/7</strong><span>Hospital availability shown on the current listing</span></div>
+      <div class="stat"><strong>Poonch</strong><span>Serving patients in the local community</span></div>
+      <div class="stat"><strong>1 Tap</strong><span>Call or get directions from the website</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Contact & Location</div>
+      <h2>Reach Life Care Multispeciality Hospital</h2>
+      <p>For appointments, availability and medical information, contact the hospital directly.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <div class="contact-item">
+          <div class="icon">📞</div>
+          <div><strong>Phone</strong><br><a style="color:var(--teal);font-weight:800" href="tel:+919541996123">095419 96123</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📍</div>
+          <div><strong>Address</strong><br>Nakhan Wali Road, Old City,<br>Poonch, Jammu and Kashmir 185101</div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">🕐</div>
+          <div><strong>Hours</strong><br>Open 24 hours</div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="tel:+919541996123">Call Hospital</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Life+Care+Multispeciality+Hospital+Nakhan+Wali+Road+Poonch+Jammu+Kashmir">Open in Maps</a>
+        </div>
+      </div>
+      <div class="map">
+        <div>
+          <div style="font-size:52px">📍</div>
+          <h3 style="font-size:24px;color:var(--navy);margin:8px 0">Life Care Multispeciality Hospital</h3>
+          <p style="color:var(--muted);margin-bottom:18px">Nakhan Wali Road, Old City, Poonch</p>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Life+Care+Multispeciality+Hospital+Nakhan+Wali+Road+Poonch+Jammu+Kashmir">View Location on Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Life Care Multispeciality Hospital, Poonch</span>
+    <span>Designed as a professional hospital website concept</span>
+  </div>
+</footer>
+</body>
+</html>
